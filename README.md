@@ -34,7 +34,7 @@ MOCHA also provides an optional refraction correction function based on ray-trac
 -   [Input file formats](#input-file-formats)
 -   [Outputs](#outputs)
 -   [OS compatibility](#os-compatibility)
--   [GPU acceleration](#gpu-acceleration)
+-   [GPU](#gpu)
 -   [GUI](#gui)
 -   [Support](#support)
 -   [Cite](#cite)
@@ -219,15 +219,12 @@ MOCHA outputs an Excel spreadsheet and visualisations of the extracted features.
 </details>
 
 ## OS compatibility
+MOCHA runs on Windows and macOS, but not currently on Linux.
 
-MOCHA has been successfully run on both Windows and macOS. Given its compatibility with macOS, it will likely also run on Linux, though this has not yet been tested.
-
-## GPU acceleration
-
+## GPU
 MOCHA relies on MATLAB's `dlarray` and `gpuArray` functions to move input images to the GPU when `canUseGPU` indicates that a supported device is available. However, due to [MATLAB GPU computing requirements](https://uk.mathworks.com/help/parallel-computing/gpu-computing-requirements.html), only NVIDIA CUDA-enabled GPUs are supported as of R2026a. On macOS or machines without a CUDA-enabled GPU, processing automatically falls back to CPU.
 
 ## GUI
-
 <p align="center">
 <img src="READMEfigures/GUI.png" alt="GUI" width="800"/>
 </p>
