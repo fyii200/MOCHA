@@ -130,7 +130,7 @@ MOCHA/
 
 ## Installation
 
-MOCHA is easy to set up and run locally. A single installer (`MOCHAinstaller.exe` for Windows or `MOCHAinstaller.app` for macOS) bundles all dependencies, including the trained DL models, and handles the entire installation process.
+MOCHA is easy to set up and run locally. A single [installer](https://github.com/fyii200/MOCHA/releases/tag/v1.3.0) (`MOCHA_installer.exe` for Windows or `MOCHA_installer.app` for macOS) bundles all dependencies, including the trained DL models, and handles the entire installation process.
 
 **Note:** The first time you run MOCHA after installation, it must complete several setup tasks in the background (e.g. unpacking and caching files). This can make MOCHA appear unresponsive: for example, taking much longer to launch or showing no immediate change after clicking buttons (e.g. loading input files). **This is expected, so allow time for it to respond after each GUI interaction.** Session initialisation should be much faster on subsequent runs.
 
