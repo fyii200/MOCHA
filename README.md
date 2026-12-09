@@ -6,7 +6,7 @@
 
 **MOCHA** *(**M**ultifunctional **O**cular **C**haracteristics & **H**ealth **A**nalyser)* is a free, open-source desktop application designed to extract a wide range of quantitative features from anterior segment optical coherence tomography (AS-OCT) B-scans. It comes with a user-friendly graphical user interface (GUI) and currently offers two workflows, or "modes": a fully automatic primary mode for analysing standard-view B-scans and a semi-automatic ancillary mode for ciliary muscle (CM) analysis. Optional tools for manual boundary refinement are available via the GUI. A detailed description of MOCHA is available here (TBU).
 
-The animations below show the primary and ancillary modes in action. MOCHA automatically detects relevant surface boundaries and localises the scleral spur(s) using deep learning (DL) and other image processing techniques *(note: manual CM boundary refinement is required in ancillary mode)*. The software then extracts the following quantitative features:
+The animations below show both modes in action (left/top: primary mode). MOCHA automatically detects relevant surface boundaries and localises the scleral spur(s) using deep learning (DL) and other image processing techniques. *Note that manual CM boundary refinement is expected to be required in ancillary mode*. The software then extracts the following quantitative features:
 
 -   Primary mode: Central corneal thickness, corneal arc length, anterior chamber depth, lens vault, angle opening distance (AOD), trabecular-iris space area (TISA), iris area, iris curvature, spur-to-spur distance and pupil diameter. *Batch processing is supported in this mode.*
 
@@ -143,9 +143,9 @@ Please refer to [GUI](#gui) for information on the various GUI elements mentione
 
 MOCHA defaults to primary mode whenever you start a new session. To start the analysis:
 
-1.  **[Required]** Click the `Input` button to select the folder containing your input B-scans. MOCHA will automatically scan and load all compatible files.
+1.  **[Required]** Click `Input` to select the folder containing your input B-scans. MOCHA will automatically scan and load all compatible files.
 
-2.  **[Optional]** By default, the output folder will be created at the same directory level as the input folder. Click the `Output` button to choose a different location.
+2.  **[Optional]** By default, the output folder is created at the same directory level as the input folder. Click `Output` to choose a different location.
 
 3.  **[Optional]** Go to `Settings` and select:
 
