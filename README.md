@@ -4,9 +4,9 @@
 <img src="READMEfigures/logo.png" alt="logo" width="200"/>
 </p>
 
-**MOCHA** *(**M**ultifunctional **O**cular **C**haracteristics & **H**ealth **A**nalyser)* is a free, open-source desktop application designed to extract a wide range of quantitative features from anterior segment optical coherence tomography (AS-OCT) B-scans. It comes with a user-friendly graphical user interface (GUI) and currently offers two workflows, or "modes": a fully automatic primary mode for analysing standard-view B-scans and a semi-automatic ancillary mode for ciliary muscle (CM) analysis. Optional tools for manual boundary refinement are available via the GUI. A detailed description of MOCHA is available here.
+**MOCHA** *(**M**ultifunctional **O**cular **C**haracteristics & **H**ealth **A**nalyser)* is a free, open-source desktop application designed to extract a wide range of quantitative features from anterior segment optical coherence tomography (AS-OCT) B-scans. It comes with a user-friendly graphical user interface (GUI) and currently offers two workflows, or "modes": a fully automatic primary mode for analysing standard-view B-scans and a semi-automatic ancillary mode for ciliary muscle (CM) analysis. Optional tools for manual boundary refinement are available via the GUI. A detailed description of MOCHA is available here (TBU).
 
-The first and second animations below show the primary and ancillary modes in action. MOCHA automatically detects relevant surface boundaries and localises the scleral spur(s) using deep learning (DL) and other image processing techniques *(note: manual CM boundary refinement is required in ancillary mode)*. The software then extracts the following quantitative features:
+The animations below show the primary and ancillary modes in action. MOCHA automatically detects relevant surface boundaries and localises the scleral spur(s) using deep learning (DL) and other image processing techniques *(note: manual CM boundary refinement is required in ancillary mode)*. The software then extracts the following quantitative features:
 
 -   Primary mode: Central corneal thickness, corneal arc length, anterior chamber depth, lens vault, angle opening distance (AOD), trabecular-iris space area (TISA), iris area, iris curvature, spur-to-spur distance and pupil diameter. *Batch processing is supported in this mode.*
 
@@ -19,7 +19,7 @@ The first and second animations below show the primary and ancillary modes in ac
 
 ------------------------------------------------------------------------
 
-MOCHA also provides an optional refraction correction function based on ray-tracing, which may be required depending on the imaging device and acquisition protocol. The animations below show how each surface boundary shifts as the refractive indices of relevant structures are gradually reduced to 1 in both modes.
+MOCHA also offers an optional refraction correction feature based on ray tracing, which may be required depending on the imaging device and acquisition protocol. The animations below show how each surface boundary shifts as the refractive indices of relevant structures are gradually reduced to 1 in both modes.
 
 <p align="center">
 <img src="READMEfigures/RIprimary.gif" alt="RIprimary" width="400"/> 
@@ -33,10 +33,11 @@ MOCHA also provides an optional refraction correction function based on ray-trac
 -   [Getting started](#getting-started)
 -   [Input file formats](#input-file-formats)
 -   [Outputs](#outputs)
--   [OS compatibility](#os-compatibility)
--   [GPU](#gpu)
 -   [GUI](#gui)
+-   [OS compatibility](#os-compatibility)
+-   [GPU acceleration](#gpu-acceleration)
 -   [Support](#support)
+-   [Updates](#updates)
 -   [Cite](#cite)
 
 ## Directory structure
@@ -82,7 +83,7 @@ MOCHA/
 │   ├── checkDetectionFailures.m
 │   ├── updatePlot.m
 │   └── getHeader.m
-├── +metrics/                                      # Scripts for measuring various quantitative features
+├── +metrics/                                      # Scripts for extracting various quantitative features
 │   ├── getACD.m                                   
 │   ├── getApexIdx.m
 │   ├── getCCT.m
@@ -169,12 +170,10 @@ In ancillary mode, you can only process the loaded B-scans individually:
 2.  `Draw` -\> `Guide` or `Drag` -\> `Measure` -\> `Save`
 
 ## Input file formats
-
 MOCHA supports DICOM, PNG and JPG formats. However, DICOM is the preferred format because it contains pixel spacing metadata (mm/pixel), which enable parameters including TISA and AOD to be measured at specific physical distances (e.g. 0.5mm) from the scleral spur.
 
 ## Outputs
-
-MOCHA outputs an Excel spreadsheet and visualisations of the extracted features. The table below summarises the content of the spreadsheet.
+MOCHA outputs an Excel spreadsheet and visualisations of the extracted features (saved in `MOCHAoutput/AS-primary` for primary mode or `MOCHAoutput/AS-CM` for ancillary mode). The table below summarises the contents of the spreadsheet.
 
 <details>
 
@@ -217,12 +216,6 @@ MOCHA outputs an Excel spreadsheet and visualisations of the extracted features.
 | `detectionFailures` | Both | String describing any detection failures |
 
 </details>
-
-## OS compatibility
-MOCHA runs on Windows and macOS, but not currently on Linux.
-
-## GPU
-MOCHA relies on MATLAB's `dlarray` and `gpuArray` functions to move input images to the GPU when `canUseGPU` indicates that a supported device is available. However, due to [MATLAB GPU computing requirements](https://uk.mathworks.com/help/parallel-computing/gpu-computing-requirements.html), only NVIDIA CUDA-enabled GPUs are supported as of R2026a. On macOS or machines without a CUDA-enabled GPU, processing automatically falls back to CPU.
 
 ## GUI
 <p align="center">
@@ -285,12 +278,21 @@ MOCHA relies on MATLAB's `dlarray` and `gpuArray` functions to move input images
 
 </details>
 
-## Support
+## OS compatibility
+MOCHA currently runs on Windows and macOS but not on Linux.
 
+## GPU acceleration
+MOCHA relies on MATLAB's `dlarray` and `gpuArray` functions to move input images to the GPU when `canUseGPU` indicates that a supported device is available. However, due to [MATLAB GPU computing requirements](https://uk.mathworks.com/help/parallel-computing/gpu-computing-requirements.html), only NVIDIA CUDA-enabled GPUs are supported as of R2026a. On macOS or machines without a CUDA-enabled GPU, processing automatically falls back to CPU.
+
+## Support
 MOCHA is an evolving software suite with additional functions/features planned for future releases. If you use the software and encounter any issues/bugs or have any suggestions/requests, please drop me an email!
 
 [fabian.yii\@cityu-dg.edu.cn](mailto:fabian.yii@cityu-dg.edu.cn)
 
-## Cite
+## Updates
+ **2026-12-08:** Initial public release of MOCHA (v1.3.0).
+ 
 
+## Cite
 If you use this software or any part of its codebase, please consider citing:
+[TBU]
