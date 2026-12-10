@@ -226,7 +226,7 @@ MOCHA outputs an Excel spreadsheet and visualisations of the extracted features 
 
 <summary><strong>Click to expand</strong></summary>
 
-1.  **File selection**
+1.  **Files panel**
 
     *Input*/*Output button*: Select the input and output directories.
 
@@ -246,7 +246,7 @@ MOCHA outputs an Excel spreadsheet and visualisations of the extracted features 
 
     *Batch-process button*: Automatically analyses all loaded B-scans in primary mode (*Detect + Measure + Save*).
 
-3.  **Main tools**
+3.  **Tools panel**
 
     *Detect button*: Automatically detects relevant surface boundaries.
 
