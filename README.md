@@ -276,6 +276,10 @@ MOCHA outputs an Excel spreadsheet and visualisations of the extracted features 
 
     *Numeric spinners*: Adjust the refractive indices when refraction correction is enabled (note: `Angle reference` = `AODloc` in the Excel spreadsheet; see [Outputs](#outputs))
 
+5.  **Results panel**
+
+    *Table:* Displays the extracted AS-OCT features after clicking *Measure*
+
 </details>
 
 ## OS compatibility
