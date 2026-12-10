@@ -6,7 +6,7 @@
 
 **MOCHA** *(**M**ultipurpose **O**cular **C**haracteristics & **H**ealth **A**nalyser)* is a free, open-source desktop application designed to extract a wide range of quantitative features from anterior segment optical coherence tomography (AS-OCT) B-scans. It comes with a user-friendly graphical user interface (GUI) and currently offers two workflows, or "modes": a fully automatic primary mode for analysing standard-view B-scans and a semi-automatic ancillary mode for ciliary muscle (CM) analysis. Optional tools for manual boundary refinement are available via the GUI. A detailed description of MOCHA is available here (TBU).
 
-The animations below show both modes in action (left/top: primary mode). MOCHA automatically detects relevant surface boundaries and localises the scleral spur(s) using deep learning (DL) and other image processing techniques. *Note that manual CM boundary refinement is expected to be required in ancillary mode*. The software then extracts the following quantitative features:
+The animations below show both modes in action (left/top: primary mode). MOCHA automatically detects relevant anatomical boundaries and localises the scleral spur(s) using deep learning (DL) and other image processing techniques. *Note that manual CM boundary refinement is expected to be required in ancillary mode*. The software then extracts the following quantitative features:
 
 -   Primary mode: Central corneal thickness, corneal arc length, anterior chamber depth, lens vault, angle opening distance (AOD), trabecular-iris space area (TISA), iris area, iris curvature, spur-to-spur distance and pupil diameter. *Batch processing is supported in this mode.*
 
@@ -189,7 +189,7 @@ MOCHA outputs an Excel spreadsheet and visualisations of the extracted features 
 | `SSx, SSy` | Ancillary | X- and y-coordinates of scleral spur within the cropped image (if `cropped` = yes) or the original image (if `cropped` = no) |
 | `unit` | Both | Unit of measurement: mm or mm<sup>2</sup> if pixel spacing info is available; otherwise, pixels |
 | `AODloc` (controlled by `Angle reference` in `Tools`) | Primary | Location relative to the scleral spur at which `AOD`/`leftAOD`/`rightAOD` is measured and up to which `TISA`/`leftTISA`/`rightTISA` is calculated (expressed in mm if pixel spacing info is available; otherwise, as a decimal proportion of `postCorneaLength`) |
-| `antCorneaLength, postCorneaLength` | Primary | Arc length of the anterior and posterior corneal surfaces, expressed in mm or pixels |
+| `antCorneaLength, postCorneaLength` | Primary | Arc length of the anterior and posterior corneal boundaries, expressed in mm or pixels |
 | `CCTapex` | Primary | Central corneal thickness measured at the anterior corneal apex, expressed in mm or pixels |
 | `leftAOD, rightAOD` | Primary | Left- and right-side angle opening distance, measured at `AODloc` and expressed in mm or pixels; note that laterality refers to position within the image |
 | `AOD` | Ancillary | Angle opening distance, measured at `AODloc` and expressed in mm or pixels; not measured when pixel spacing info is unavailable |
@@ -201,10 +201,10 @@ MOCHA outputs an Excel spreadsheet and visualisations of the extracted features 
 | `PD` | Primary | Pupil diameter, expressed in mm or pixels |
 | `leftIrisArea, rightIrisArea` | Primary | Left and right iris area, expressed in mm<sup>2</sup> or pixels; note that laterality refers to position within the image |
 | `leftIrisCurv, rightIrisCurv` | Primary | Left and right iris curvature, expressed in mm or pixels; note that laterality refers to position within the image |
-| `CMlength` | Ancillary | Arc length of the anterior surface of ciliary muscle, expressed in mm or pixels |
+| `CMlength` | Ancillary | Arc length of the anterior boundary of ciliary muscle, expressed in mm or pixels |
 | `CMT25p, CMT50p, CMT70p` | Ancillary | Ciliary muscle thickness measured at 25%, 50% and 75% of `CMlength` from the scleral spur |
 | `CMT1mm, CMT2mm, ... CMT7mm` | Ancillary | Ciliary muscle thickness measured at 1mm, 2mm ... up to a maximum of 7mm from the scleral spur; not measured when pixel spacing info is unavailable |
-| `SClength` | Ancillary | Arc length of the anterior scleral surface, expressed in mm or pixels |
+| `SClength` | Ancillary | Arc length of the anterior scleral boundary, expressed in mm or pixels |
 | `SCT25p, SCT50p, SCT75p` | Ancillary | Scleral thickness measured at 25%, 50% and 75% of `SClength` from the scleral spur |
 | `SCT1mm, SCT2mm, ... SCT7mm` | Ancillary | Scleral thickness measured at 1mm, 2mm ... up to a maximum of 7mm from the scleral spur; not measured when pixel spacing info is unavailable |
 | `RIcorrection` | Both | yes/no: whether refraction correction was applied |
@@ -248,7 +248,7 @@ MOCHA outputs an Excel spreadsheet and visualisations of the extracted features 
 
 3.  **Tools panel**
 
-    *Detect button*: Automatically detects relevant surface boundaries.
+    *Detect button*: Automatically detects relevant anatomical boundaries and fits second-dgeree polynomial curves to the extracted surface boundaries, except for the iris.
 
     *Measure button*: Extracts quantitative features.
 
