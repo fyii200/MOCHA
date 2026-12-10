@@ -6,7 +6,7 @@
 
 **MOCHA** *(**M**ultipurpose **O**cular **C**haracteristics & **H**ealth **A**nalyser)* is a free, open-source desktop application designed to extract a wide range of quantitative features from anterior segment optical coherence tomography (AS-OCT) B-scans. It comes with a user-friendly graphical user interface (GUI) and currently offers two workflows, or "modes": a fully automatic primary mode for analysing standard-view B-scans and a semi-automatic ancillary mode for ciliary muscle (CM) analysis. Optional tools for manual boundary refinement are available via the GUI. A detailed description of MOCHA is available here (TBU).
 
-The animations below show both modes in action (left/top: primary mode). MOCHA automatically detects relevant anatomical boundaries and localises the scleral spur(s) using deep learning (DL) and other image processing techniques. *Note that manual CM boundary refinement is expected to be required in ancillary mode*. The software then extracts the following quantitative features:
+The animations below show both modes in action (left/top: primary mode). MOCHA automatically delineates relevant anatomical boundaries and localises the scleral spur(s) using deep learning (DL) and other image processing techniques. *Note that manual CM boundary refinement is expected to be required in ancillary mode*. The software then extracts the following quantitative features:
 
 -   Primary mode: Central corneal thickness, corneal arc length, anterior chamber depth, lens vault, angle opening distance (AOD), trabecular-iris space area (TISA), iris area, iris curvature, spur-to-spur distance and pupil diameter. *Batch processing is supported in this mode.*
 
@@ -214,7 +214,7 @@ MOCHA outputs an Excel spreadsheet and visualisations of the extracted features 
 | `CL_n` | Both | Refractive index of the contact lens (applicable only when `RIcorrection` is yes and contact lens checkbox is selected); value = 1 when contact lens checkbox is not selected |
 | `CM_n` | Ancillary | Refractive index of the ciliary muscle (applicable only when `RIcorrection` is yes) |
 | `SC_n` | Ancillary | Refractive index of the sclera (applicable only when `RIcorrection` is yes) |
-| `detectionFailures` | Both | String describing any detection failures |
+| `detectionFailures` | Both | String describing any detection (delineation) failures |
 
 </details>
 
@@ -249,7 +249,7 @@ MOCHA outputs an Excel spreadsheet and visualisations of the extracted features 
 
 3.  **Tools panel**
 
-    *Detect button*: Automatically detects relevant anatomical boundaries and fits second-dgeree polynomial curves to the extracted surface boundaries, except for the iris.
+    *Detect button*: Automatically delineates relevant anatomical boundaries and fits second-dgeree polynomial curves to the extracted surface boundaries, except for the iris.
 
     *Measure button*: Extracts quantitative features.
 
