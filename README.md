@@ -4,7 +4,7 @@
 <img src="READMEfigures/logo.png" alt="logo" width="200"/>
 </p>
 
-**MOCHA** *(**M**ultifunctional **O**cular **C**haracteristics & **H**ealth **A**nalyser)* is a free, open-source desktop application designed to extract a wide range of quantitative features from anterior segment optical coherence tomography (AS-OCT) B-scans. It comes with a user-friendly graphical user interface (GUI) and currently offers two workflows, or "modes": a fully automatic primary mode for analysing standard-view B-scans and a semi-automatic ancillary mode for ciliary muscle (CM) analysis. Optional tools for manual boundary refinement are available via the GUI. A detailed description of MOCHA is available here (TBU).
+**MOCHA** *(**M**ultipurpose **O**cular **C**haracteristics & **H**ealth **A**nalyser)* is a free, open-source desktop application designed to extract a wide range of quantitative features from anterior segment optical coherence tomography (AS-OCT) B-scans. It comes with a user-friendly graphical user interface (GUI) and currently offers two workflows, or "modes": a fully automatic primary mode for analysing standard-view B-scans and a semi-automatic ancillary mode for ciliary muscle (CM) analysis. Optional tools for manual boundary refinement are available via the GUI. A detailed description of MOCHA is available here (TBU).
 
 The animations below show both modes in action (left/top: primary mode). MOCHA automatically detects relevant surface boundaries and localises the scleral spur(s) using deep learning (DL) and other image processing techniques. *Note that manual CM boundary refinement is expected to be required in ancillary mode*. The software then extracts the following quantitative features:
 
