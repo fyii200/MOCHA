@@ -115,6 +115,7 @@ MOCHA/
 │   ├── utils.py
 │   ├── train.py
 │   └── main.sh
+├── weights/                                       # Deep learning model weights; see "Releases"
 ├── READMEfigures/                                 # README figures
 │   ├── logo.png
 │   ├── GUI.png
