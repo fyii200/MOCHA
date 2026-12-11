@@ -1,4 +1,4 @@
-# MOCHA: open-source software for AS-OCT analysis
+# MOCHA: open-source software for quantitative AS-OCT analysis
 
 <p align="center">
 <img src="READMEfigures/logo.png" alt="logo" width="200"/>
