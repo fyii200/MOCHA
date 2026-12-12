@@ -4,9 +4,9 @@
 <img src="READMEfigures/logo.png" alt="logo" width="200"/>
 </p>
 
-**MOCHA** *(**M**ultipurpose **O**cular **C**haracteristics & **H**ealth **A**nalyser)* is a free, open-source desktop application designed to extract a wide range of quantitative features from anterior segment optical coherence tomography (AS-OCT) B-scans. It comes with a user-friendly graphical user interface (GUI) and currently offers two workflows, or "modes": a fully automatic primary mode for analysing standard-view B-scans and a semi-automatic ancillary mode for ciliary muscle (CM) analysis. Optional tools for manual boundary refinement are available via the GUI. A detailed description of MOCHA is available here (TBU).
+**MOCHA** *(**M**ultipurpose **O**cular **C**haracteristics & **H**ealth **A**nalyser)* is a free, open-source desktop application designed to extract a wide range of quantitative features from anterior segment optical coherence tomography (AS-OCT) scans. It features a user-friendly graphical user interface (GUI) and currently offers two workflows, or "modes": a fully automatic primary mode for analysing standard-view B-scans and a semi-automatic ancillary mode for ciliary muscle (CM) analysis. The software automatically delineates anatomical boundaries and localises the scleral spur using deep learning (DL) and classical image processing pipelines, with interactive tools available for manual refinement. A detailed description of MOCHA is available here (TBU).
 
-The animations below show both modes in action (left/top: primary mode). MOCHA automatically delineates relevant anatomical boundaries and localises the scleral spur(s) using deep learning (DL) and other image processing techniques. *Note that manual CM boundary refinement is expected to be required in ancillary mode*. The software then extracts the following quantitative features:
+The animations below show both modes in action (left/top: primary mode). Note that manual CM boundary refinement is expected to be required in ancillary mode. The software extracts the following quantitative features:
 
 -   Primary mode: Central corneal thickness, corneal arc length, anterior chamber depth, lens vault, angle opening distance (AOD), trabecular-iris space area (TISA), iris area, iris curvature, spur-to-spur distance and pupil diameter. *Batch processing is supported in this mode.*
 
@@ -19,7 +19,7 @@ The animations below show both modes in action (left/top: primary mode). MOCHA a
 
 ------------------------------------------------------------------------
 
-MOCHA also offers an optional refraction correction feature based on ray tracing, which may be required depending on the imaging device and acquisition protocol. The animations below show how each surface boundary shifts as the refractive indices of relevant structures are gradually reduced to 1 in both modes.
+MOCHA also supports refraction correction via raytracing (image dewarping), which may be required depending on the imaging device and acquisition protocol. The animations below show how each surface boundary shifts as the refractive indices of relevant structures are gradually reduced to 1 in both modes.
 
 <p align="center">
 <img src="READMEfigures/RIprimary.gif" alt="RIprimary" width="400"/> 
