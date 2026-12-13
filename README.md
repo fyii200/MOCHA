@@ -4,13 +4,13 @@
 <img src="READMEfigures/logo.png" alt="logo" width="200"/>
 </p>
 
-**MOCHA** *(**M**ultipurpose **O**cular **C**haracteristics & **H**ealth **A**nalyser)* is a free, open-source desktop application designed to extract a wide range of quantitative features from anterior segment optical coherence tomography (AS-OCT) scans. It features a user-friendly graphical user interface (GUI) and currently offers two workflows, or "modes": a fully automatic primary mode for analysing standard-view B-scans and a semi-automatic ancillary mode for ciliary muscle (CM) analysis. The software automatically delineates anatomical boundaries and localises the scleral spur using deep learning (DL) and classical image processing pipelines, with interactive tools available for manual refinement. A detailed description of MOCHA is available here (TBU).
+**MOCHA** *(**M**ultipurpose **O**cular **C**haracteristics & **H**ealth **A**nalyser)* is a free, open-source desktop application designed to extract a wide range of quantitative features from anterior segment optical coherence tomography (AS-OCT) scans. It features a user-friendly graphical user interface (GUI) and currently offers two workflows, or "modes": a fully automatic primary mode for analysing standard-view B-scans and a semi-automatic ancillary mode for ciliary muscle (CM) analysis. The software automatically delineates anatomical boundaries and localises the scleral spur using deep learning (DL) and classical image processing pipelines, with interactive tools available for manual refinement when needed. A detailed description of MOCHA is available here (TBU).
 
-The animations below show both modes in action (left/top: primary mode). Note that manual CM boundary refinement is expected to be required in ancillary mode. The software extracts the following quantitative features:
+The animations below show both modes in action (left/top: primary mode). Note that manual CM boundary refinement is expected to be required in ancillary mode due to the use of few—show segmentation in the pipeline. The software extracts the following quantitative features:
 
--   Primary mode: Central corneal thickness, corneal arc length, anterior chamber depth, lens vault, angle opening distance (AOD), trabecular-iris space area (TISA), iris area, iris curvature, spur-to-spur distance and pupil diameter. *Batch processing is supported in this mode.*
+-   Primary mode: Central corneal thickness, anterior/posterior corneal arc length, anterior chamber depth, lens vault, angle opening distance (AOD), trabecular-iris space area (TISA), iris area, iris curvature, spur-to-spur distance and pupil diameter. *Batch processing is supported in this mode.*
 
--   Ancillary mode: CM thickness, CM arc length, scleral thickness, scleral length, AOD and TISA.
+-   Ancillary mode: CM thickness, anterior CM arc length, scleral thickness, anterior scleral arc length, AOD and TISA.
 
 <p align="center">
 <img src="READMEfigures/primary.gif" alt="primary" width="400"/> 
