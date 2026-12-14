@@ -4,7 +4,9 @@
 <img src="READMEfigures/logo.png" alt="logo" width="200"/>
 </p>
 
-**MOCHA** *(**M**ultipurpose **O**cular **C**haracteristics & **H**ealth **A**nalyser)* is a free, open-source desktop application designed to extract a wide range of quantitative features from anterior segment optical coherence tomography (AS-OCT) scans. It features a user-friendly graphical user interface (GUI) and currently offers two workflows, or "modes": a fully automatic primary mode for analysing standard-view B-scans and a semi-automatic ancillary mode for ciliary muscle (CM) analysis. The software automatically delineates anatomical boundaries and localises the scleral spur using deep learning (DL) and classical image processing pipelines, with interactive tools available for manual refinement when needed. A detailed description of MOCHA is available here (TBU).
+**MOCHA** *(**M**ultipurpose **O**cular **C**haracteristics & **H**ealth **A**nalyser)* is a free, open-source desktop application designed to extract a wide range of quantitative features from anterior segment optical coherence tomography (AS-OCT) scans. It features a user-friendly graphical user interface (GUI) and currently offers two workflows, or "modes": a fully automatic primary mode for analysing standard-view B-scans and a semi-automatic ancillary mode for ciliary muscle (CM) analysis. The software automatically delineates anatomical boundaries and localises the scleral spur using deep learning (DL) and classical image processing pipelines, with interactive tools available for manual refinement when needed. 
+
+A detailed description of MOCHA is available here ([preprint](https://doi.org/10.64898/2026.12.10.26369468)).
 
 The animations below show both modes in action (left/top: primary mode). Note that manual CM boundary refinement is expected to be required in ancillary mode due to the use of few-shot segmentation in the pipeline. The software extracts the following quantitative features:
 
@@ -300,4 +302,23 @@ MOCHA is an evolving software suite with additional functions/features planned f
 
 ## Cite
 If you use this software or any part of its codebase, please consider citing:
-[TBU]
+
+**APA format**
+```
+Yii, F., & Lee, J. (2026). MOCHA: Open-source software for quantitative analysis of anterior segment optical coherence tomography. medRxiv. https://doi.org/10.64898/2026.12.10.26369468
+```
+
+**or BibTeX**
+```
+@article {Yii2026.12.10.26369468,
+	author = {Yii, Fabian and Lee, Jeongmin},
+	title = {MOCHA: open-source software for quantitative analysis of anterior segment optical coherence tomography},
+	elocation-id = {2026.12.10.26369468},
+	year = {2026},
+	doi = {10.64898/2026.12.10.26369468},
+	publisher = {Cold Spring Harbor Laboratory Press},
+	URL = {https://www.medrxiv.org/content/early/2026/12/13/2026.12.10.26369468},
+	eprint = {https://www.medrxiv.org/content/early/2026/12/13/2026.12.10.26369468.full.pdf},
+	journal = {medRxiv}
+}
+```
